@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar conta — Limpa Sogra</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="pub-header">
+        <a class="logo" href="index.html" aria-label="Página inicial">
+          <img src="/assets/fe874.png" alt="Limpa Sogra" />
+        </a>
+        <div class="actions">
+          <a href="login.html">Login</a>
+          <a class="primary small" href="registo.html">Criar conta</a>
+        </div>
+      </header>
+
+      <main class="auth-layout">
+        <form class="auth-form" action="index.html" method="get">
+          <div>
+            <p class="eyebrow">Começar</p>
+            <h1>Criar a sua conta</h1>
+            <p class="auth-sub">Preencha os seus dados para aceder à sua Home.</p>
+          </div>
+
+          <div class="form-fields">
+            <label class="field">
+              <span>Nome completo</span>
+              <input type="text" name="nome" placeholder="O seu nome" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="nome@exemplo.pt" autocomplete="email" required />
+            </label>
+            <label class="field">
+              <span>Palavra-passe</span>
+              <input type="password" name="password" placeholder="Pelo menos 8 caracteres" autocomplete="new-password" minlength="8" required />
+            </label>
+            <label class="field">
+              <span>Confirmar palavra-passe</span>
+              <input type="password" name="password2" placeholder="Repita a palavra-passe" autocomplete="new-password" minlength="8" required />
+            </label>
+
+            <label class="check terms">
+              <input type="checkbox" required />
+              Li e aceito os Termos de utilização e a Política de privacidade.
+            </label>
+
+            <button class="primary block" type="submit">→&nbsp;&nbsp;Criar conta</button>
+          </div>
+
+          <p class="form-alt">Já tem conta? <a class="link" href="login.html">Fazer login</a></p>
+        </form>
+
+        <aside class="auth-panel">
+          <p class="eyebrow inline"><img src="/assets/ea4ef.svg" alt="" />O seu espaço de trabalho</p>
+          <h2>Dias, locais e serviços.<br />Tudo organizado.</h2>
+          <img src="/assets/7814d.png" alt="Ambiente de limpeza" />
+          <div class="panel-card">
+            <img src="/assets/91e22.svg" alt="" />
+            <div>
+              <strong>A seguir: a sua Home</strong>
+              <small>O resumo do seu trabalho, assim que entrar.</small>
+            </div>
+            <span class="arrow">→</span>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="pub-footer">
+        <span>© 2026 Limpa Sogra</span>
+        <span>Privacidade</span>
+      </footer>
+    </div>
+  </body>
+</html>

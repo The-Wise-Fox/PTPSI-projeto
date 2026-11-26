@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locais de trabalho — Limpa Sogra</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="logo-button" href="home.html" aria-label="Ir para a Home">
+          <img src="assets/fe874.png" alt="Limpa Sogra" />
+        </a>
+        <nav class="topnav" aria-label="Navegação principal">
+          <a href="home.html">Home</a>
+          <a href="dias.html">Dias trabalhados</a>
+          <a class="active" href="locais.html">Locais de trabalho</a>
+          <a href="servicos.html">Serviços</a>
+        </nav>
+        <details class="account-wrap">
+          <summary class="account">
+            <span class="avatar">AS</span>
+            <span class="account-name">Ana Silva</span>
+            <img class="icon" src="assets/4a844.svg" width="16" height="16" alt="" />
+          </summary>
+          <div class="account-menu">
+            <strong>Ana Silva</strong>
+            <span>ana.silva@example.com</span>
+            <a href="index.html">Terminar sessão</a>
+          </div>
+        </details>
+      </header>
+
+      <main class="workspace">
+        <div class="content">
+          <div class="page-header">
+            <p class="eyebrow">O MEU ESPAÇO / LOCAIS DE TRABALHO</p>
+            <div class="title-row">
+              <h1>Locais de trabalho</h1>
+              <button class="primary-button" data-open-dialog="action-dialog" type="button">
+                <img class="icon" src="assets/68eab.svg" width="18" height="18" alt="" />
+                Adicionar local
+              </button>
+            </div>
+            <p class="description">Os seus locais, contactos e contratos, sempre à mão.</p>
+          </div>
+
+          <div class="search-row">
+            <div class="search-group">
+              <label class="search-input">
+                <img class="icon" src="assets/8ac75.svg" width="17" height="17" alt="" />
+                <input
+                  placeholder="Pesquisar local ou morada"
+                  data-search="#places-table"
+                  data-count="#places-count"
+                  data-count-suffix=" locais"
+                />
+              </label>
+              <span id="places-count">3 locais</span>
+            </div>
+            <label class="select-like">
+              <select aria-label="Tipo de contrato">
+                <option>Todos os contratos</option>
+              </select>
+              <img class="icon" src="assets/4a844.svg" width="16" height="16" alt="" />
+            </label>
+          </div>
+
+          <section class="data-table places-table" id="places-table">
+            <div class="table-head">
+              <span>Nome</span>
+              <span>Morada</span>
+              <span>Número de telemóvel</span>
+              <span>Email</span>
+              <span>Tipo de contrato</span>
+            </div>
+            <div class="table-row" data-searchable>
+              <span><strong>Casa Matos</strong><small>Habitação</small></span>
+              <span><span>Rua das Acácias, 24</span><small>4100-012 Porto</small></span>
+              <span>912 345 678</span>
+              <span>casa.matos@example.com</span>
+              <span><b class="tag">6 meses</b></span>
+            </div>
+            <div class="table-row" data-searchable>
+              <span><strong>Atelier Flores</strong><small>Escritório</small></span>
+              <span><span>Rua de Cedofeita, 112</span><small>4050-174 Porto</small></span>
+              <span>923 456 789</span>
+              <span>atelier.flores@example.com</span>
+              <span><b class="tag">3 meses</b></span>
+            </div>
+            <div class="table-row" data-searchable>
+              <span><strong>Clínica do Parque</strong><small>Espaço comercial</small></span>
+              <span><span>Av. da Boavista, 680</span><small>4100-112 Porto</small></span>
+              <span>934 567 890</span>
+              <span>clinica.parque@example.com</span>
+              <span><b class="tag">1 dia</b></span>
+            </div>
+            <div class="table-footer">
+              <span id="places-foot">3 locais de trabalho</span>
+              <span>Página 1 de 1</span>
+            </div>
+          </section>
+
+          <div class="inline-note">
+            <img class="icon" src="assets/1b43a.svg" width="16" height="16" alt="" />
+            <span>Estes locais estão associados aos registos apresentados em Dias trabalhados.</span>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <nav class="side-nav" aria-label="O seu espaço">
+            <p>O SEU ESPAÇO</p>
+            <a href="home.html"><img class="icon" src="assets/e1c3a.svg" width="18" height="18" alt="" /><span>Home</span></a>
+            <a href="dias.html"><img class="icon" src="assets/0bb8f.svg" width="18" height="18" alt="" /><span>Dias trabalhados</span></a>
+            <a class="active" href="locais.html"><img class="icon" src="assets/2104b.svg" width="18" height="18" alt="" /><span>Locais de trabalho</span></a>
+            <a href="servicos.html"><img class="icon" src="assets/fd6df.svg" width="18" height="18" alt="" /><span>Serviços</span></a>
+          </nav>
+          <section class="demo-card">
+            <img class="icon" src="assets/fb038.svg" width="22" height="22" alt="" />
+            <strong>Tudo no seu lugar.</strong>
+            <span>Dias, locais e serviços num só espaço de trabalho.</span>
+            <b>DADOS DEMONSTRATIVOS</b>
+          </section>
+        </aside>
+      </main>
+
+      <footer>© 2026 Limpa Sogra</footer>
+    </div>
+
+    <dialog id="action-dialog">
+      <form class="dialog" method="dialog">
+        <div>
+          <p class="eyebrow">NOVO REGISTO</p>
+          <h2>Adicionar local</h2>
+        </div>
+        <label>Nome do local<input placeholder="Nome do local" /></label>
+        <label>Detalhes<textarea placeholder="Adicione uma nota opcional"></textarea></label>
+        <div class="dialog-actions">
+          <button class="secondary-button" type="button" data-close-dialog>Cancelar</button>
+          <button class="primary-button" type="submit">Guardar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
